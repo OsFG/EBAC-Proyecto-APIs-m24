@@ -1,0 +1,108 @@
+nav{
+    a{
+        color: $nav-text-color;
+    }
+
+    button{
+        color: $nav-text-color;
+    }
+}
+
+.lupa-i__lupa-svg{
+    width: 15px;
+}
+
+.menu-lateral{
+    box-sizing: border-box;
+    right: 0;
+    width: 36%;
+    height: 100%;
+    transition: all .25s ease;
+
+    display: inline-block;
+
+    @include scrn29REM{
+        width: 60%;
+    } 
+
+    .drawer-header{
+        padding: 1rem 1rem 0 1rem;
+    }
+}
+
+.esp-gral__datos-peli{
+    justify-self: center;
+    border: 2px solid #000000;
+    box-sizing: border-box;
+    padding: auto;
+
+    .poster-area{
+        background: $poster-backgnd-color1;
+        text-align: center;
+        width: 36%;
+
+        img{
+            height: 420px;
+            margin: 1.2rem;
+            box-sizing: border-box;
+            max-width: 309px;
+        }
+
+        .sin-poster{
+            width: 300px;
+            height: auto;
+            margin: 1rem;
+            box-sizing: border-box;        
+        }
+    }
+    .srchd-poster{
+        background: $poster-backgnd-color2;
+        width: fit-content;
+        justify-self: center;
+        margin: 1rem;
+
+        img{
+            max-width: 330px;;
+        }
+    }
+
+    .srchd-info{
+        max-width: 84%;
+        text-align: justify;
+        margin: .3rem 1rem;
+        justify-self: center;
+
+        h3, h5{
+            text-align: center;
+        }
+
+        p{
+            font-size: clamp(.85rem, 1.2vw, 1rem);
+        }
+    }
+}
+
+.ftr{    
+    .ftr-sctns{
+        margin: 0 3.9vw;
+        box-sizing: border-box;
+        padding-left: 15px;
+
+        .ftr__ul{
+            list-style-type: disclosure-closed;
+
+            .ftr__li{
+                padding: 0.5rem 1rem;
+                
+                .ftr__a{
+                    text-decoration: none;
+                    color: $main-text-color;
+                }
+            }
+        }
+    }
+
+    @include scrn29REM{
+        flex-direction: column;
+    }    
+}

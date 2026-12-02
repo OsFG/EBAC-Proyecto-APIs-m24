@@ -1,0 +1,56 @@
+body{
+    color: $main-text-color;
+}
+
+
+.dos{
+    margin: .15rem 3.6rem;
+    gap: 2rem;
+}
+
+.navbar-options{
+    justify-content: center;
+}
+
+.navbar{
+    background-color: $nav-backgnd-color;
+}
+
+.body-area{
+    display: grid;
+    grid-template-columns: 1fr;
+
+    grid-template-areas: 
+    "hdr"
+    "mn"
+    "ftr";
+    min-height: 100vh;
+    min-width: 100wh;
+
+    background-color:$body-backgnd-color;
+}
+
+.esp-gral{
+    @include contenidoEspacioGeneral(repeat(auto-fit, minmax( 354px, 1fr )), 1rem, 1.5rem auto 2.5rem auto);
+    justify-content: center;
+    max-width: 81%;
+}
+
+.datos-peli{
+    display: grid;
+
+    grid-template-columns: 1.2fr 3fr;
+    grid-template-areas: 
+    "poster-area info-area";
+
+    gap: 1.5rem;
+    box-sizing: border-box;
+}
+
+.ftr{
+    display: flex;
+    padding: 2rem;
+    box-sizing: border-box;
+
+    background-color: $ftr-backgnd-color;
+}

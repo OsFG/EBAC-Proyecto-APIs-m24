@@ -1,0 +1,23 @@
+$main-text-color: #fbfafa;
+
+$nav-text-color: #e5e3e3;
+$nav-backgnd-color: #252525;
+
+$body-backgnd-color: #0965b6;
+
+$poster-backgnd-color1: linear-gradient(to right, #3f3e3e 95%, #0965b6 5%);
+$poster-backgnd-color2: linear-gradient(to right, #3f3e3e 35%, #0965b6 65%); //#3f3e3e;
+
+$ftr-backgnd-color: #383636;
+
+@mixin contenidoEspacioGeneral($grid-tmp-col, $gapVal, $marginVal){
+    display: grid;
+    grid-template-columns: $grid-tmp-col;
+    gap: $gapVal;
+    box-sizing: border-box;
+    margin: $marginVal;
+}
+
+@mixin scrn29REM{
+    @media screen and (max-width: 28.5rem){@content;};
+}

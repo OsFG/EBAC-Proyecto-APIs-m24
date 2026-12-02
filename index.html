@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Reset -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+        integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tipografías -->
+    <!-- Noto Serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Raleway -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    
+    <!-- CSS Propio -->
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- CDN Axios -->    
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.21.0/dist/axios.min.js" defer></script>    
+
+    <!-- Archivo JS -->    
+    <script src="js/functions.js" defer></script>
+
+    <title>Peli-index</title>
+
+</head>
+
+<body>
+    <section class="body-area">
+        <header class="hdr">
+            <!-- Nombre de la página  //// Barra de search /// ícono de home-->
+            <nav class="navbar md:navbar-expand bg-1">
+                <div class="container-fluid dos">
+                    <a class="navbar-brand" href="#">Peli-index</a>
+                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                        data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                    </button>
+                    <dialog class="drawer menu-lateral" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                        <div class="drawer-header justify-content-between">
+                            <h5 class="drawer-title" id="navbarDrawerLabel">Menú</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="drawer"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="drawer-body mb-2 mb:md-0 navbar-options">
+                            <ul class="nav navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                                        Géneros
+                                    </button>
+                                    <div class="menu">
+                                        <a class="menu-item" href="#">Acción</a>
+                                        <a class="menu-item" href="#">Terror</a>
+                                        <a class="menu-item" href="#">Comedia</a>
+                                        <a class="menu-item" href="#">Sci-Fi</a>
+                                    </div>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-disabled="true">Registro</a>
+                                </li>
+                            </ul>
+                            <form class="d-flex gap-2" role="search" id="form-busqueda">
+                                <input class="form-control" type="search" placeholder="Buscar película" aria-label="Search" id="input-pelicula"/>
+                                <button class="btn-solid btn-icon theme-secondary" type="submit">
+                                    <i class="lupa-i">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><g clip-path="url(#a)"><path d="m21 21-4.343-4.343m0 0A8 8 0 1 0 5.343 5.343a8 8 0 0 0 11.314 11.314" stroke="#292929" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h24v24H0z"/></clipPath></defs>
+                                            <use href="#search" />
+                                        </svg>
+                                    </i>
+                                </button>
+                            </form>
+                        </div>
+                    </dialog>
+                </div>
+            </nav>
+
+        </header>
+
+
+        <main class="mn">
+            <div class="esp-gral">
+
+            </div>
+        </main>
+
+
+        <footer class="ftr">
+            <section class="ftr-sctns ftr-sctns--1">
+                <ul class="ftr__ul">
+                    <li class="ftr__li"><a class="ftr__a" href="T-y-C.html">T&eacute;rminos y Condiciones</a></li>
+                    <li class="ftr__li"><a class="ftr__a" href="aviso-privacidad.html">Aviso de privacidad</a></li>
+                    <li class="ftr__li"><a class="ftr__a" href="T-y-C.html">Marca registrada</a></li>
+                </ul>
+            </section>
+            <section class="ftr-sctns ftr-sctns--2">
+                <ul class="ftr__ul">
+                    <article class="redes">
+                        <li class="ftr__li"><a class="ftr__a" href="aviso-privacidad.html">Redes sociales</a></li>
+                    </article>
+                    <article>
+                        <li class="ftr__li">
+                            <p>Correo de contacto: <br>
+                                <a class="ftr__a" href="mailto:contacto@email.com">contacto@email.com</a>
+                            </p>
+
+                        </li>
+                    </article>
+                </ul>
+            </section>
+        </footer>
+
+    </section>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+
+</html>
